@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 324｜Miniature Mindscape: keeps the photo and distils the meaning and mood behind it into one tiny handmade object-symbol, like a kept talisman, an old badge or a small doorway into a memory — a simplified, symbolic form with limited detail, unusual proportions and subtle asymmetry, in a quietly magical-realist manner, leaving room to imagine rather than explain. Paper grain, wax pastel, coloured pencil, dry-brush pigment and slight screenprint imperfection with a matte feel; a soft, low-saturation but lively palette of warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow with one tiny bright touch; extreme whitespace and a tiny note or collection number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-324 or asks for a quiet magical-realist talisman, tiny memory emblem or tactile miniature symbol from a photo.",
+  "short_description": "微物心象：把照片背后的情绪收成一个像护符般的微小手作物件，安静漂在大片留白里",
+  "zh-CN": {
+    "name": "微物心象",
+    "tagline": "保留原照片，把一份很大的情绪收进一个像护符般的微小物件里。",
+    "look": "照片保持原样，设计部分不解释完整对象，而是从照片的意味和情绪里提出一个微小的物件式符号，像被收藏的护符、一枚旧徽章，或通往某段记忆的小入口。造型简化、象征化，细节有限，比例独特，带一点不对称，有安静的魔幻感，留下想象空间。表面有纸纹、蜡笔、色铅笔、干刷和轻微丝网误差，哑光。颜色低饱和但有生气：暖米白、雾蓝、粉蓝、苔绿、柔珊瑚、淡黄，再点一处很小的亮色。符号极小，可以轻微漂浮在大片空白中；旁边只有一行小注或收藏编号。",
+    "traits": [
+      "安静魔幻",
+      "微小物件",
+      "巨大情绪",
+      "蜡笔干刷",
+      "极端留白"
+    ],
+    "good": [
+      "带回忆或心事的照片：车窗外的远山、空着的秋千、门缝里的光",
+      "有象征意味的小物：一把钥匙、一封信、一只纸鹤、一盏小灯",
+      "想做成纪念护符、私人收藏卡或安静的头像的照片"
+    ],
+    "poor": [
+      "需要讲清楚是什么、发生了什么的照片：产品说明、新闻、活动记录",
+      "热闹、喧哗、信息很多的照片：节日人群、集市、球赛",
+      "想要光泽质感、CG、卡通或醒目大徽章的需求"
+    ]
+  },
+  "en": {
+    "name": "Miniature Mindscape",
+    "tagline": "Keeps your photo and folds a large feeling into one tiny object, like a talisman.",
+    "look": "The photo stays as it is. The design does not explain the whole object; it draws a tiny object-like symbol out of the photo's meaning and mood, like a kept talisman, an old badge or a small doorway into a memory. The form is simplified and symbolic, with limited detail, unusual proportions and a slight asymmetry, quietly magical and open to imagination. The surface carries paper grain, wax pastel, coloured pencil, dry brush and slight screenprint imperfection, all matte. Colours are muted yet alive: warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow, with one very small bright touch. The symbol is tiny and may seem to float in a vast empty space, with only one small note or collection number beside it.",
+    "traits": [
+      "Quiet magic",
+      "Tiny object",
+      "Large feeling",
+      "Crayon and dry brush",
+      "Extreme whitespace"
+    ],
+    "good": [
+      "Photos holding a memory or an unspoken thought: far hills through a train window, an empty swing, light through a door crack",
+      "Small objects with symbolic weight: a key, a letter, a paper crane, a small lamp",
+      "Photos you want as a keepsake charm, a private collection card or a quiet avatar"
+    ],
+    "poor": [
+      "Photos that must explain what something is or what happened: product explainers, news, event records",
+      "Loud, busy photos full of information: festival crowds, markets, ball games",
+      "Wanting glossy finishes, CG, cartoons or a bold large badge"
+    ]
+  },
+  "ja": {
+    "name": "小さな物の心象",
+    "tagline": "写真はそのままに、大きな気持ちを、お守りのような小さな物ひとつに込めます。",
+    "look": "写真はそのまま残し、デザイン側は対象全体を説明せず、写真の意味と気分から、小さな物のようなシンボルを取り出します。大切にしまわれたお守り、古いバッジ、ある記憶への小さな入り口のようです。形は簡略で象徴的、細部は少なく、比率は独特で、わずかな非対称があり、静かな魔法の気配と想像の余地を残します。表面には紙の粒子、クレヨン、色鉛筆、ドライブラシ、わずかなシルクスクリーンのずれがあり、マットです。色は彩度が低くても生気があり、温かな生成り、霧のような青、パウダーブルー、苔の緑、柔らかなコーラル、淡い黄に、ごく小さな明るい色を一点。シンボルはとても小さく、広大な余白に少し浮かぶように置かれ、横には小さな注記かコレクション番号が一行あるだけです。",
+    "traits": [
+      "静かな魔法",
+      "小さな物",
+      "大きな気持ち",
+      "クレヨンとドライブラシ",
+      "極端な余白"
+    ],
+    "good": [
+      "思い出や胸の内を宿した写真：車窓の遠い山、誰もいないブランコ、扉のすき間の光",
+      "象徴的な意味をもつ小物：鍵、手紙、折り鶴、小さなランプ",
+      "記念のお守り、私的なコレクションカード、静かなアイコンにしたい写真"
+    ],
+    "poor": [
+      "何なのか、何が起きたのかをはっきり伝えたい写真：商品説明、報道、イベントの記録",
+      "にぎやかで情報の多い写真：祭りの人混み、市場、球技の試合",
+      "光沢のある仕上げ、CG、キャラクター、目立つ大きなバッジを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "작은 사물의 심상",
+    "tagline": "원래 사진은 그대로 두고, 커다란 감정을 부적 같은 아주 작은 물건 하나에 담습니다.",
+    "look": "사진은 그대로 두고, 디자인 쪽은 대상 전체를 설명하지 않고, 사진의 의미와 기분에서 아주 작은 물건 같은 심벌을 꺼냅니다. 소중히 간직한 부적, 오래된 배지, 어떤 기억으로 들어가는 작은 입구 같습니다. 형태는 단순하고 상징적이며 세부는 적고 비율은 독특하고 약간 비대칭이어서, 조용한 마법 같은 느낌과 상상할 여지를 남깁니다. 표면에는 종이 결, 크레용, 색연필, 마른 붓, 살짝 어긋난 실크스크린이 있고 무광입니다. 색은 채도가 낮지만 생기 있게 따뜻한 미색, 안개 낀 파랑, 파우더 블루, 이끼 초록, 부드러운 코랄, 연노랑에 아주 작은 밝은 색 한 점을 더합니다. 심벌은 아주 작게 광활한 여백 속에 살짝 떠 있는 듯하고, 곁에는 작은 메모나 소장 번호 한 줄뿐입니다.",
+    "traits": [
+      "조용한 마법",
+      "작은 사물",
+      "큰 감정",
+      "크레용과 마른 붓",
+      "극단적 여백"
+    ],
+    "good": [
+      "추억이나 속마음이 담긴 사진: 차창 밖 먼 산, 빈 그네, 문틈으로 새는 빛",
+      "상징적인 의미가 있는 작은 물건: 열쇠, 편지, 종이학, 작은 등",
+      "기념 부적, 개인 소장 카드, 조용한 프로필 사진으로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "무엇인지, 무슨 일이 있었는지 분명히 전해야 하는 사진: 제품 설명, 뉴스, 행사 기록",
+      "시끌벅적하고 정보가 많은 사진: 축제 인파, 시장, 구기 경기",
+      "광택 마감, CG, 캐릭터, 눈에 띄는 큰 배지를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "صورة وجدانية لشيء صغير",
+    "tagline": "يحتفظ بصورتك ويطوي إحساساً كبيراً في شيء صغير جداً يشبه التميمة.",
+    "look": "تبقى الصورة كما هي، ولا يشرح التصميم الشيء كاملاً، بل يستخرج من معنى الصورة ومزاجها رمزاً صغيراً جداً على هيئة غرض، كتميمة محفوظة أو شارة قديمة أو باب صغير إلى ذكرى. الشكل مبسّط ورمزي، قليل التفاصيل، غريب النِّسب، فيه عدم تناظر خفيف، بسحر هادئ يترك متّسعاً للخيال. على السطح حبيبات الورق وأقلام الشمع والأقلام الملوّنة والفرشاة الجافة وأخطاء طفيفة في الطباعة الحريرية، وكله مطفأ. الألوان خافتة لكنها حيّة: أبيض دافئ وأزرق ضبابي وأزرق باهت وأخضر طحلبي ومرجاني ناعم وأصفر فاتح، مع لمسة مضيئة صغيرة جداً. الرمز ضئيل قد يبدو طافياً في فراغ شاسع، ولا يرافقه إلا سطر صغير من ملاحظة أو رقم في مجموعة.",
+    "traits": [
+      "سحر هادئ",
+      "غرض صغير",
+      "إحساس كبير",
+      "شمع وفرشاة جافة",
+      "فراغ شديد"
+    ],
+    "good": [
+      "صور تحمل ذكرى أو خاطراً غير معلن: تلال بعيدة من نافذة القطار، أرجوحة خالية، ضوء من شق باب",
+      "أغراض صغيرة لها ثقل رمزي: مفتاح، رسالة، طائر ورقي، مصباح صغير",
+      "صور تريدها تميمة تذكارية أو بطاقة لمقتنيات خاصة أو صورة شخصية هادئة"
+    ],
+    "poor": [
+      "صور يجب أن تشرح ما الشيء أو ما الذي حدث: شروح المنتجات، الأخبار، توثيق الفعاليات",
+      "صور صاخبة مزدحمة بالمعلومات: حشود المهرجانات، الأسواق، مباريات الكرة",
+      "الرغبة في لمعان أو مجسّمات حاسوبية أو كرتون أو شارة كبيرة لافتة"
+    ]
+  }
+}

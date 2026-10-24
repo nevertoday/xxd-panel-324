@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-324
-description: "Create XXD Panel 324 raster artwork: a faithful photograph paired with one tiny handmade emblem whose small object carries a large quiet feeling. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-324 or asks for this 微物心象 style."
+description: "XXD Panel 324｜Miniature Mindscape: keeps the photo and distils the meaning and mood behind it into one tiny handmade object-symbol, like a kept talisman, an old badge or a small doorway into a memory — a simplified, symbolic form with limited detail, unusual proportions and subtle asymmetry, in a quietly magical-realist manner, leaving room to imagine rather than explain. Paper grain, wax pastel, coloured pencil, dry-brush pigment and slight screenprint imperfection with a matte feel; a soft, low-saturation but lively palette of warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow with one tiny bright touch; extreme whitespace and a tiny note or collection number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-324 or asks for a quiet magical-realist talisman, tiny memory emblem or tactile miniature symbol from a photo."
 ---
 
 # XXD Panel 324
