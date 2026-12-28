@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 324｜Miniature Mindscape: keeps the photo and distils the meaning and mood behind it into one tiny handmade object-symbol, like a kept talisman, an old badge or a small doorway into a memory — a simplified, symbolic form with limited detail, unusual proportions and subtle asymmetry, in a quietly magical-realist manner, leaving room to imagine rather than explain. Paper grain, wax pastel, coloured pencil, dry-brush pigment and slight screenprint imperfection with a matte feel; a soft, low-saturation but lively palette of warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow with one tiny bright touch; extreme whitespace and a tiny note or collection number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-324 or asks for a quiet magical-realist talisman, tiny memory emblem or tactile miniature symbol from a photo.",
-  "short_description": "微物心象：把照片背后的情绪收成一个像护符般的微小手作物件，安静漂在大片留白里",
+  "short_description": "毛边小风物·粉蜡笔干擦·手工护身符：把照片背后的情绪收成一个像护符般的微小手作物件，安静漂在大片留白里",
   "zh-CN": {
-    "name": "微物心象",
+    "name": "毛边小风物·粉蜡笔干擦·手工护身符",
+    "old_name": "微物心象",
+    "open": "粗纸带着纤维，粉蜡笔干擦出哑光色块。整片风景到这里，缩成一枚微型徽记。",
+    "points": [
+      {
+        "title": "给运河旧船编上号",
+        "text": "「No. 27」印在运河窄船那张右上角，底下排着几个词条。加上这串编号和词条，河边旧船就换了身份，成了编目收录的藏品。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "截掉大殿，只留屋顶",
+        "text": "粗糙的干笔飞白扫在屋檐底边，红枫神社那张不画殿身。成片红叶缩成几片飘叶。省去殿身和树冠后，屋脊尖角和檐下雕花清清楚楚地露了出来。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "下半区只挑一件核心物件，背景不画，缩到三分之一大小悬在中央。图形够小，干笔毛边和纸纤维才显眼。四周空得够宽，它就能立成一枚徽记。",
+    "trick_prompt": "粗纤维米纸底，提取主体局部缩成三分之一悬在中央，粉蜡笔干涂出毛边，不画背景，配细小字与编号。",
+    "when": "拍了大场景、只想留住其中一处时最合适。老屋檐、旧船、木栈道，或一朵睡莲都行。",
     "tagline": "保留原照片，把一份很大的情绪收进一个像护符般的微小物件里。",
     "look": "照片保持原样，设计部分不解释完整对象，而是从照片的意味和情绪里提出一个微小的物件式符号，像被收藏的护符、一枚旧徽章，或通往某段记忆的小入口。造型简化、象征化，细节有限，比例独特，带一点不对称，有安静的魔幻感，留下想象空间。表面有纸纹、蜡笔、色铅笔、干刷和轻微丝网误差，哑光。颜色低饱和但有生气：暖米白、雾蓝、粉蓝、苔绿、柔珊瑚、淡黄，再点一处很小的亮色。符号极小，可以轻微漂浮在大片空白中；旁边只有一行小注或收藏编号。",
     "traits": [

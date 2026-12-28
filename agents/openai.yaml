@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 324"
-  short_description: "微物心象：把照片背后的情绪收成一个像护符般的微小手作物件，安静漂在大片留白里"
+  short_description: "毛边小风物·粉蜡笔干擦·手工护身符：把照片背后的情绪收成一个像护符般的微小手作物件，安静漂在大片留白里"
   default_prompt: "Use $xxd-panel-324 to turn my photo into Miniature Mindscape artwork."
