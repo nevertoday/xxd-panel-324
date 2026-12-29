@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 324｜Miniature Mindscape: keeps the photo and distils the meaning and mood behind it into one tiny handmade object-symbol, like a kept talisman, an old badge or a small doorway into a memory — a simplified, symbolic form with limited detail, unusual proportions and subtle asymmetry, in a quietly magical-realist manner, leaving room to imagine rather than explain. Paper grain, wax pastel, coloured pencil, dry-brush pigment and slight screenprint imperfection with a matte feel; a soft, low-saturation but lively palette of warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow with one tiny bright touch; extreme whitespace and a tiny note or collection number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-324 or asks for a quiet magical-realist talisman, tiny memory emblem or tactile miniature symbol from a photo.",
+  "skill_description": "XXD Panel 324｜Frayed Vignettes: keeps the photo and distils the meaning and mood behind it into one tiny handmade object-symbol, like a kept talisman, an old badge or a small doorway into a memory — a simplified, symbolic form with limited detail, unusual proportions and subtle asymmetry, in a quietly magical-realist manner, leaving room to imagine rather than explain. Paper grain, wax pastel, coloured pencil, dry-brush pigment and slight screenprint imperfection with a matte feel; a soft, low-saturation but lively palette of warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow with one tiny bright touch; extreme whitespace and a tiny note or collection number. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-324 or asks for a quiet magical-realist talisman, tiny memory emblem or tactile miniature symbol from a photo.",
   "short_description": "毛边小风物·粉蜡笔干擦·手工护身符：把照片背后的情绪收成一个像护符般的微小手作物件，安静漂在大片留白里",
   "zh-CN": {
     "name": "毛边小风物·粉蜡笔干擦·手工护身符",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Miniature Mindscape",
+    "name": "Frayed Vignettes · Dry Crayon · Handmade Talisman",
+    "old_name": "Miniature Mindscape",
+    "open": "The coarse paper shows its fibres; dry crayon leaves matte patches of colour. The whole landscape shrinks down to a tiny emblem.",
+    "points": [
+      {
+        "title": "Number the old canal boat",
+        "text": "“No. 27” sits in the top right of the canal boat image, with a few catalogue entries underneath. That number and those entries give the old waterside boat a new identity: a catalogued item in a collection.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "Crop the hall, keep the roof",
+        "text": "Rough, broken dry-crayon strokes run along the bottom edge of the eaves; the shrine image leaves out the building below. The red maple leaves shrink to a few drifting leaves. With the building and the tree canopy gone, the sharp roof peak and the carvings under the eaves stand clear.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Choose just one key object for the lower half. Leave out the background, shrink it to a third of its size, and let it float in the centre. Small shapes make the dry, frayed edges and paper fibres stand out. Leave plenty of space around it and it can hold its own as an emblem.",
+    "trick_prompt": "Coarse-fibred off-white paper, extract a detail of the subject and reduce it to one-third scale, floating in the centre, use dry crayon to leave frayed edges, no background, with small text and a number.",
+    "when": "Best when you've photographed a big scene and want to keep just one part of it. Old eaves, an old boat, a wooden boardwalk, or a water lily will do.",
     "tagline": "Keeps your photo and folds a large feeling into one tiny object, like a talisman.",
     "look": "The photo stays as it is. The design does not explain the whole object; it draws a tiny object-like symbol out of the photo's meaning and mood, like a kept talisman, an old badge or a small doorway into a memory. The form is simplified and symbolic, with limited detail, unusual proportions and a slight asymmetry, quietly magical and open to imagination. The surface carries paper grain, wax pastel, coloured pencil, dry brush and slight screenprint imperfection, all matte. Colours are muted yet alive: warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow, with one very small bright touch. The symbol is tiny and may seem to float in a vast empty space, with only one small note or collection number beside it.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "小さな物の心象",
-    "tagline": "写真はそのままに、大きな気持ちを、お守りのような小さな物ひとつに込めます。",
+    "name": "毛羽立つ小さな風物・クレヨンのかすれ塗り・手作り護符",
+    "old_name": "小さな物の心象",
+    "open": "繊維の見えるざらついた紙に、クレヨンのかすれ塗りでつや消しの色面をつくります。風景まるごとが、ここでは小さな紋章ひとつに縮まります。",
+    "points": [
+      {
+        "title": "運河の古い船に番号を",
+        "text": "運河のナローボートの絵では、右上に「No. 27」が印され、その下にいくつかの項目が並んでいます。この番号と項目が加わると、川辺の古い船は目録に載る収蔵品へと姿を変えます。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "社殿を省き、屋根だけに",
+        "text": "紅葉の神社の絵では、社殿を描かず、屋根の下端に粗いドライブラシのかすれを走らせています。一面の紅葉を、ひらひら舞う数枚の葉に縮めています。社殿と木々の樹冠を省いたことで、屋根の頂点と軒下の彫刻がくっきり見えてきます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "下半分には中心となるものを1つだけ選び、背景を描かず、3分の1の大きさに縮めて中央に浮かべます。小さくすると、乾いた筆のかすれた縁や紙の繊維が目に留まります。まわりに十分な余白をとれば、それはひとつの紋章として立ち上がります。",
+    "trick_prompt": "繊維の粗い生成り色の紙、主役の一部を取り出して3分の1に縮め中央に浮かべる、クレヨンのかすれ塗りで毛羽立った縁をつくる、背景なし、小さな文字と番号。",
+    "when": "大きな景色を撮ったあと、その中の1つだけを残したいときに向いています。古い家の軒、古い船、木道、あるいは1輪のスイレンでも使えます。",
+    "tagline": "元の写真を残し、大きな感情をお守りのような小さなものに閉じ込めます。",
     "look": "写真はそのまま残し、デザイン側は対象全体を説明せず、写真の意味と気分から、小さな物のようなシンボルを取り出します。大切にしまわれたお守り、古いバッジ、ある記憶への小さな入り口のようです。形は簡略で象徴的、細部は少なく、比率は独特で、わずかな非対称があり、静かな魔法の気配と想像の余地を残します。表面には紙の粒子、クレヨン、色鉛筆、ドライブラシ、わずかなシルクスクリーンのずれがあり、マットです。色は彩度が低くても生気があり、温かな生成り、霧のような青、パウダーブルー、苔の緑、柔らかなコーラル、淡い黄に、ごく小さな明るい色を一点。シンボルはとても小さく、広大な余白に少し浮かぶように置かれ、横には小さな注記かコレクション番号が一行あるだけです。",
     "traits": [
       "静かな魔法",
-      "小さな物",
-      "大きな気持ち",
-      "クレヨンとドライブラシ",
+      "小さなもの",
+      "大きな感情",
+      "クレヨンのドライブラシ",
       "極端な余白"
     ],
     "good": [
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "작은 사물의 심상",
-    "tagline": "원래 사진은 그대로 두고, 커다란 감정을 부적 같은 아주 작은 물건 하나에 담습니다.",
+    "name": "거친 가장자리 풍경 · 파스텔 드라이 터치 · 수제 부적",
+    "old_name": "작은 사물의 심상",
+    "open": "결이 살아 있는 거친 종이에 파스텔 드라이 터치로 무광 색면을 만들어요. 풍경 전체가 작은 엠블럼 하나로 압축돼요.",
+    "points": [
+      {
+        "title": "운하의 낡은 배에 번호 붙이기",
+        "text": "'No. 27'은 운하의 좁은 배 그림 오른쪽 위에 찍혀 있고, 아래에는 몇 개의 항목이 줄지어 있어요. 이 번호와 항목을 더하니 운하의 낡은 배가 목록에 오른 소장품으로 새롭게 보이기 시작해요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "전각은 덜어내고 지붕만 남기기",
+        "text": "거친 파스텔 드라이 터치로 생긴 흰 붓자국이 처마 밑 가장자리에 남아 있어요. 붉은 단풍나무가 있는 신사 그림에는 전각 몸체를 그리지 않았어요. 붉은 잎 무리는 흩날리는 잎 몇 장으로 줄었어요. 전각 몸체와 나무 수관을 덜어내니 지붕마루의 뾰족한 끝과 처마 밑 조각이 또렷하게 드러나요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "아래쪽 영역에는 핵심 사물 하나만 고르고, 배경은 그리지 않은 채 크기를 3분의 1로 줄여 중앙에 띄워요. 그림이 작아야 드라이 터치의 거친 가장자리와 종이 섬유가 눈에 들어와요. 주변을 넉넉히 비우면 엠블럼 하나처럼 우뚝 서요.",
+    "trick_prompt": "거친 섬유질 미색 종이 바탕, 주인공의 일부를 뽑아 3분의 1 크기로 줄여 중앙에 띄우기, 파스텔 드라이 터치로 거친 가장자리 만들기, 배경은 그리지 않기, 작은 글자와 번호 곁들이기",
+    "when": "큰 장면을 찍고 그중 한 곳만 간직하고 싶을 때 잘 맞아요. 오래된 집 처마, 낡은 배, 나무 데크길, 또는 수련 한 송이도 좋아요.",
+    "tagline": "원본 사진은 그대로 두고, 부적처럼 아주 작은 물건 하나에 커다란 감정을 담아요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 대상 전체를 설명하지 않고, 사진의 의미와 기분에서 아주 작은 물건 같은 심벌을 꺼냅니다. 소중히 간직한 부적, 오래된 배지, 어떤 기억으로 들어가는 작은 입구 같습니다. 형태는 단순하고 상징적이며 세부는 적고 비율은 독특하고 약간 비대칭이어서, 조용한 마법 같은 느낌과 상상할 여지를 남깁니다. 표면에는 종이 결, 크레용, 색연필, 마른 붓, 살짝 어긋난 실크스크린이 있고 무광입니다. 색은 채도가 낮지만 생기 있게 따뜻한 미색, 안개 낀 파랑, 파우더 블루, 이끼 초록, 부드러운 코랄, 연노랑에 아주 작은 밝은 색 한 점을 더합니다. 심벌은 아주 작게 광활한 여백 속에 살짝 떠 있는 듯하고, 곁에는 작은 메모나 소장 번호 한 줄뿐입니다.",
     "traits": [
-      "조용한 마법",
-      "작은 사물",
-      "큰 감정",
-      "크레용과 마른 붓",
-      "극단적 여백"
+      "고요한 마법",
+      "아주 작은 물건",
+      "커다란 감정",
+      "크레용 드라이 터치",
+      "극단적인 여백"
     ],
     "good": [
       "추억이나 속마음이 담긴 사진: 차창 밖 먼 산, 빈 그네, 문틈으로 새는 빛",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "صورة وجدانية لشيء صغير",
-    "tagline": "يحتفظ بصورتك ويطوي إحساساً كبيراً في شيء صغير جداً يشبه التميمة.",
+    "name": "مشاهد صغيرة خشنة الحواف · فرك جاف بألوان الباستيل · تميمة يدوية",
+    "old_name": "صورة وجدانية لشيء صغير",
+    "open": "تبرز ألياف الورق، ويترك الفرك الجاف بألوان الباستيل مساحات لونية مطفأة. وينكمش المشهد كله حتى يصير شارة صغيرة جداً.",
+    "points": [
+      {
+        "title": "ترقيم قارب القناة القديم",
+        "text": "في صورة القارب الضيق في القناة، يظهر «No. 27» في الزاوية العليا اليمنى، وتحته بضعة بنود. مع هذا الرقم والتصنيفات، تتغير هوية القارب القديم عند الضفة، فيصبح قطعة مسجلة في فهرس مقتنيات.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "قصّ المبنى وترك السقف",
+        "text": "تظهر آثار الفرك الجاف الخشنة والمتقطعة على الحافة السفلى للسقف، ولا يظهر جسم المزار في صورة المزار المحاط بأوراق القيقب الحمراء. وتصغر أوراق القيقب الحمراء حتى تصير أوراق شجر متطايرة قليلة. بعد حذف جسم المزار وتاج الشجرة، تظهر زاوية السقف الحادة والزخارف المنحوتة تحته بوضوح.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "في النصف السفلي، يُختار غرض أساسي واحد فقط، وتُترك الخلفية بلا رسم، ويُصغّر الغرض إلى الثلث ليطفو في الوسط. حين يكون الشكل صغيراً بما يكفي، تظهر حواف الفرك الجاف وألياف الورق. واترك حوله مساحة واسعة، فيبرز كأنه شارة.",
+    "trick_prompt": "خلفية من ورق عاجي خشن الألياف، استخرج جزءاً من العنصر الرئيسي وصغّره إلى الثلث ليطفو في الوسط، استخدم ألوان الباستيل بفرك جاف ذي حواف خشنة، بلا خلفية مرسومة، مع كلمات صغيرة ورقم.",
+    "when": "يناسب هذا الأسلوب حين تلتقط مشهداً واسعاً وتريد الاحتفاظ بموضع واحد منه. يصلح لسقف بيت قديم، أو قارب قديم، أو ممشى خشبي، أو زنبقة ماء.",
+    "tagline": "يحتفظ بالصورة الأصلية، ويكثّف إحساساً كبيراً في غرض صغير كأنه تميمة.",
     "look": "تبقى الصورة كما هي، ولا يشرح التصميم الشيء كاملاً، بل يستخرج من معنى الصورة ومزاجها رمزاً صغيراً جداً على هيئة غرض، كتميمة محفوظة أو شارة قديمة أو باب صغير إلى ذكرى. الشكل مبسّط ورمزي، قليل التفاصيل، غريب النِّسب، فيه عدم تناظر خفيف، بسحر هادئ يترك متّسعاً للخيال. على السطح حبيبات الورق وأقلام الشمع والأقلام الملوّنة والفرشاة الجافة وأخطاء طفيفة في الطباعة الحريرية، وكله مطفأ. الألوان خافتة لكنها حيّة: أبيض دافئ وأزرق ضبابي وأزرق باهت وأخضر طحلبي ومرجاني ناعم وأصفر فاتح، مع لمسة مضيئة صغيرة جداً. الرمز ضئيل قد يبدو طافياً في فراغ شاسع، ولا يرافقه إلا سطر صغير من ملاحظة أو رقم في مجموعة.",
     "traits": [
       "سحر هادئ",
       "غرض صغير",
       "إحساس كبير",
-      "شمع وفرشاة جافة",
-      "فراغ شديد"
+      "فرك جاف بالألوان الشمعية",
+      "مساحة فارغة واسعة جداً"
     ],
     "good": [
       "صور تحمل ذكرى أو خاطراً غير معلن: تلال بعيدة من نافذة القطار، أرجوحة خالية، ضوء من شق باب",

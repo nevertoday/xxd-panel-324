@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 324｜Miniature Mindscape
+# XXD Panel 324｜Frayed Vignettes · Dry Crayon · Handmade Talisman
 
 **Keeps your photo and folds a large feeling into one tiny object, like a talisman.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The coarse paper shows its fibres; dry crayon leaves matte patches of colour. The whole landscape shrinks down to a tiny emblem.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="Number the old canal boat"><br><strong>Number the old canal boat</strong><br>“No. 27” sits in the top right of the canal boat image, with a few catalogue entries underneath. That number and those entries give the old waterside boat a new identity: a catalogued item in a collection.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Crop the hall, keep the roof"><br><strong>Crop the hall, keep the roof</strong><br>Rough, broken dry-crayon strokes run along the bottom edge of the eaves; the shrine image leaves out the building below. The red maple leaves shrink to a few drifting leaves. With the building and the tree canopy gone, the sharp roof peak and the carvings under the eaves stand clear.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Choose just one key object for the lower half. Leave out the background, shrink it to a third of its size, and let it float in the centre. Small shapes make the dry, frayed edges and paper fibres stand out. Leave plenty of space around it and it can hold its own as an emblem.
+
+Copy this line:
+
+> Coarse-fibred off-white paper, extract a detail of the subject and reduce it to one-third scale, floating in the centre, use dry crayon to leave frayed edges, no background, with small text and a number.
+
+**When to use it:** Best when you've photographed a big scene and want to keep just one part of it. Old eaves, an old boat, a wooden boardwalk, or a water lily will do.
+
+**Formerly:** Miniature Mindscape<br>**Keywords:** Quiet magic · Tiny object · Large feeling · Crayon and dry brush · Extreme whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 324 prompt.
 
-- **What it looks like:** The photo stays as it is. The design does not explain the whole object; it draws a tiny object-like symbol out of the photo's meaning and mood, like a kept talisman, an old badge or a small doorway into a memory. The form is simplified and symbolic, with limited detail, unusual proportions and a slight asymmetry, quietly magical and open to imagination. The surface carries paper grain, wax pastel, coloured pencil, dry brush and slight screenprint imperfection, all matte. Colours are muted yet alive: warm off-white, mist blue, powder blue, moss green, soft coral and pale yellow, with one very small bright touch. The symbol is tiny and may seem to float in a vast empty space, with only one small note or collection number beside it.
-- **Keywords:** Quiet magic · Tiny object · Large feeling · Crayon and dry brush · Extreme whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
